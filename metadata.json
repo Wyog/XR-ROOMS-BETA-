@@ -1,0 +1,6 @@
+{
+  "name": "XR Rooms",
+  "description": "Scan your real-world rooms, place interactive virtual objects onto digital furniture, control them with hand gestures, and customize spaces together with friends in WebXR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
